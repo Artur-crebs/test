@@ -3,7 +3,7 @@ import random
 def gra_w_zgadywanie_liczby():
     wylosowana_liczba = random.randint(1, 100)
     liczba_prob = 0
-    limit_prob = 10
+    limit_prob = 4
 
     print("Witaj w grze w zgadywanie liczby!")
 
